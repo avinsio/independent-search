@@ -1,0 +1,6 @@
+[
+ {"url":"https://example.org/guide/machine-learning","html":"<html lang='en'><title>Machine Learning Fundamentals</title><main><h1>Machine Learning Fundamentals</h1><p>Machine learning trains models using data. Supervised learning predicts labels from examples. Evaluation requires test data.</p></main></html>"},
+ {"url":"https://example.org/guide/databases","html":"<html lang='en'><title>Database Indexing Explained</title><main><h1>Database Indexes</h1><p>Databases use indexes to retrieve records efficiently. An inverted index maps terms to documents.</p></main></html>"},
+ {"url":"https://example.org/guide/search","html":"<html lang='en'><title>Search Engines and BM25 Ranking</title><main><h1>Search Ranking</h1><p>A search engine crawls pages and builds an inverted index. BM25 ranks documents using term frequency and document length.</p></main></html>"},
+ {"url":"https://example.org/guide/cooking","html":"<html lang='en'><title>Cooking Pasta</title><main><h1>Cooking</h1><p>Boil water and cook pasta until tender. Serve with tomato sauce.</p></main></html>"}
+]

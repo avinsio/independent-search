@@ -1,0 +1,19 @@
+cat > .gitignore <<'EOF'
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+node_modules/
+.next/
+out/
+.DS_Store
+EOF

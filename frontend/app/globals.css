@@ -1,0 +1,2 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{color-scheme:light}body{background:#fbfaf7;color:#242a2b;font-family:Arial,Helvetica,sans-serif}a{color:#244e78}a:hover{text-decoration:underline}input:focus{outline:2px solid #c8d8e6;outline-offset:2px}
